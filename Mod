@@ -1,0 +1,9 @@
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/modfinder-pro.git
+cd modfinder-pro
+
+# Create index.html and paste the entire ModFinder code
+# Then push it
+git add index.html
+git commit -m "Initial commit - ModFinder Pro"
+git push origin main
